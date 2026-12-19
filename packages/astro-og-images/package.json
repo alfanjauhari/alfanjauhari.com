@@ -1,6 +1,6 @@
 {
   "name": "@alfanjauhari/astro-og-images",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "Generate Open Graph images from prerendered Astro pages.",
   "license": "MIT",
   "repository": {

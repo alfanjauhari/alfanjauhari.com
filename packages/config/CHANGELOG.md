@@ -1,5 +1,11 @@
 # @alfanjauhari/config
 
+## 0.2.1
+
+### Patch Changes
+
+- d4d32e4: Share the base lint policy and editor mark commands. Apply Solid's server build conditions correctly, and report unexpected filesystem failures while retaining OG output-format fallbacks.
+
 ## 0.2.0
 
 ### Minor Changes
