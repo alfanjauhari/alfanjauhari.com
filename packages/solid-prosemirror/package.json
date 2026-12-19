@@ -1,6 +1,6 @@
 {
   "name": "@alfanjauhari/solid-prosemirror",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "A SolidJS rich text editor built on ProseMirror.",
   "license": "MIT",
   "repository": {
